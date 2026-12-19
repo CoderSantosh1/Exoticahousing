@@ -32,7 +32,7 @@ export default function Popups({ pageurl, leadForm = true }: { pageurl: string; 
   );
 }
 
-function Disclaimer({ onAgree }: { onAgree: () => void }) {
+export function Disclaimer({ onAgree }: { onAgree: () => void }) {
   return (
     <>
       <div className="fixed inset-0 z-[9998] bg-black/25 backdrop-blur-[10px]" />

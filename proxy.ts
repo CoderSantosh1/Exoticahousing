@@ -3,6 +3,7 @@ import { NextResponse, type NextRequest } from "next/server";
 /**
  * Trailing-slash rules (same as the live site):
  *  - /exotica-one32  -> 301 -> /exotica-one32/
+ *  - /exotica-one32-noida (ad landing page) keeps its slash too
  *  - any other /path/ -> 301 -> /path
  */
 const JOBS = ["planning-manager", "senior-architect", "guest-relation-executive"];
@@ -13,7 +14,10 @@ export function proxy(request: NextRequest) {
   if (pathname === "/exotica-one32") {
     return NextResponse.redirect(new URL(`/exotica-one32/${search}`, request.url), 301);
   }
-  if (pathname.length > 1 && pathname.endsWith("/") && pathname !== "/exotica-one32/") {
+  if (pathname === "/exotica-one32-noida") {
+    return NextResponse.redirect(new URL(`/exotica-one32-noida/${search}`, request.url), 301);
+  }
+  if (pathname.length > 1 && pathname.endsWith("/") && pathname !== "/exotica-one32/" && pathname !== "/exotica-one32-noida/") {
     return NextResponse.redirect(new URL(pathname.replace(/\/+$/, "") + search, request.url), 301);
   }
   // unknown query values on the query-string pages -> real 404

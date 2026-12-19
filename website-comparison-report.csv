@@ -1,0 +1,67 @@
+﻿Page,Desktop height purani,Desktop height nayi,Mobile height purani,Mobile height nayi,Side scroll,Tooti images,Notes
+/,7804,7804,6676,6676,nahi,0,OK
+/about,6381,6301,6949,6909,nahi,0,"Page ke ant me chhota height farak, headings same jagah"
+/residential,2323,2323,2823,2823,nahi,0,OK
+/exotica-one32/,5405,5405,9101,9101,nahi,0,OK
+/exotica-one32-noida/,4920,4919,6725,6725,nahi,0,Vercel par 404 (push nahi hua). Mobile farak aaj theek kiya; mobile height ab 6725 = purani
+/dreamville,3536,3536,3687,3687,nahi,0,OK
+/fresco,3742,3742,3891,3891,nahi,0,OK
+/exotica-elegance,2619,2619,2901,2901,nahi,0,OK
+/exotica-eastern-court,2619,2619,2901,2901,nahi,0,OK
+/exotica-east-square,2362,2362,2519,2519,nahi,0,OK
+/csr,5193,5193,5797,5797,nahi,0,Title/description purani se alag
+/media,1925,2700,2206,3742,nahi,0,"Media Gallery: purani par khali dikhti hai, nayi par news clippings (isliye nayi lambi)"
+/awards,2444,2444,3693,3693,nahi,0,Title/description purani se alag
+/career,2339,2339,3676,3676,nahi,0,Title/description purani se alag
+/contact-us,2625,2625,2752,2752,nahi,0,"Vercel par captcha ""Invalid domain""; Title/description purani se alag"
+/disclaimer,2062,2062,4150,4150,nahi,0,Title/description purani se alag
+/sitemap,1182,1182,1385,1385,nahi,0,Title/description purani se alag
+/events-gallery?event_category_id=1,2854,2854,3741,3741,nahi,0,OK
+/events-gallery?event_category_id=2,2854,2854,4245,4245,nahi,0,OK
+/job-detail?job=planning-manager,3293,3294,4053,4053,nahi,0,OK
+/job-detail?job=senior-architect,3328,3329,4033,4033,nahi,0,OK
+/job-detail?job=guest-relation-executive,3102,3103,3699,3699,nahi,0,OK
+/thankyou,700,700,700,700,nahi,0,OK
+
+Purana URL,Purani site,Nayi site (local),Vercel
+/,200,200,200
+/about,200,200,200
+/about.php,301 > 200,301 > 200,301 > 200
+/awards,200,200,200
+/awards.php,301 > 200,301 > 200,301 > 200
+/career,200,200,200
+/career.php,301 > 200,301 > 200,301 > 200
+/contact-us,200,200,200
+/contact-us.php,301 > 200,301 > 200,301 > 200
+/csr,200,200,200
+/csr.php,301 > 200,301 > 200,301 > 200
+/disclaimer,200,200,200
+/dreamville,200,200,200
+/dreamville.php,301 > 200,301 > 200,301 > 200
+/events-gallery.php?event_category_id=1,301 > 200,301 > 200,301 > 200
+/events-gallery.php?event_category_id=2,301 > 200,301 > 200,301 > 200
+/exotica-dreamville.php,301 > 404,301 > 200,301 > 200
+/exotica-east-square,200,200,200
+/exotica-east-square.php,301 > 200,301 > 200,301 > 200
+/exotica-eastern-court,200,200,200
+/exotica-eastern-court.php,301 > 200,301 > 200,301 > 200
+/exotica-elegance,200,200,200
+/exotica-elegance.php,301 > 200,301 > 200,301 > 200
+/exotica-one32,301 > 200,301 > 200,301 > 200
+/exotica-one32-noida/,200,200,301 > 404
+/exotica-one32-noida/www.exoticahousing.in,404,404,404
+/exotica-one32.php,301 > 301 > 200,301 > 200,301 > 200
+/exotica-one32/,200,200,200
+/exotica-one32/disclaimer.php,301 > 404,301 > 200,301 > 200
+/exotica-one32/www.exoticahousing.in,404,301 > 200,301 > 200
+/fresco,200,200,200
+/fresco.php,301 > 200,301 > 200,301 > 200
+/job-detail.php?job=guest-relation-executive,301 > 200,301 > 200,301 > 200
+/job-detail.php?job=planning-manager,301 > 200,301 > 200,301 > 200
+/job-detail.php?job=senior-architect,301 > 200,301 > 200,301 > 200
+/media,200,200,200
+/media.php,301 > 200,301 > 200,301 > 200
+/residential,200,200,200
+/residential.php,301 > 200,301 > 200,301 > 200
+/sitemap,200,200,200
+/www.exoticahousing.in,404,301 > 200,301 > 200

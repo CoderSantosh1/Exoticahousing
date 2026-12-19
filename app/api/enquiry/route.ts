@@ -20,6 +20,7 @@ export async function POST(req: Request) {
 
   const values = readEnquiry(fd);
   const errors = validateEnquiry(values);
+  if (fd.get("form") === "landing") delete errors.agreement; // the landing page's short forms have no checkbox
   const first = Object.values(errors)[0];
   if (first) return json({ status: "error", errors, message: first }, 422);
 
@@ -29,7 +30,7 @@ export async function POST(req: Request) {
     email: values.email,
     message: values.message,
     pageurl: String(fd.get("pageurl") || "").slice(0, 500),
-    agreement: "yes",
+    agreement: values.agreement ? "yes" : "no",
     source: "website",
   };
   const target = process.env.LEAD_FORWARD_URL;

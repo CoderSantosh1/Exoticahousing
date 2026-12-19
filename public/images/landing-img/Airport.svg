@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #000;
+        stroke-miterlimit: 10;
+        stroke-width: .25px;
+      }
+    </style>
+  </defs>
+  <g id="Group_6076" data-name="Group 6076">
+    <g id="Group_6075" data-name="Group 6075">
+      <g id="Group_6061" data-name="Group 6061">
+        <rect id="Rectangle_1124" data-name="Rectangle 1124" class="cls-1" x="55.55" y="29.5" width="2.13" height="23.13"/>
+      </g>
+      <g id="Group_6062" data-name="Group 6062">
+        <path id="Path_15047" data-name="Path 15047" class="cls-1" d="M76.41,62.62h-39.58v-12.12h39.59v12.12ZM38.96,62.62h35.32v-9.98h-35.32v9.98Z"/>
+      </g>
+      <g id="Group_6063" data-name="Group 6063">
+        <path id="Path_15048" data-name="Path 15048" class="cls-1" d="M66,79.07h-18.76l-10.4-16.45h39.59l-10.42,16.45ZM48.37,76.95h16.49l8.2-12.19h-32.89l8.2,12.19Z"/>
+      </g>
+      <g id="Group_6067" data-name="Group 6067">
+        <g id="Group_6064" data-name="Group 6064">
+          <path id="Path_15049" data-name="Path 15049" class="cls-1" d="M74.76,129.75h-36.28v-52.82h36.28v52.82ZM40.61,127.63h32.02v-48.56h-32.02v48.56Z"/>
+        </g>
+        <g id="Group_6065" data-name="Group 6065">
+          <rect id="Rectangle_1125" data-name="Rectangle 1125" class="cls-1" x="40.1" y="91.26" width="33.05" height="2.13"/>
+        </g>
+        <g id="Group_6066" data-name="Group 6066">
+          <rect id="Rectangle_1126" data-name="Rectangle 1126" class="cls-1" x="40.1" y="102.27" width="33.05" height="2.13"/>
+        </g>
+      </g>
+      <g id="Group_6068" data-name="Group 6068">
+        <path id="Path_15050" data-name="Path 15050" class="cls-1" d="M123.23,170.5H30.77v-42.89h92.46v42.89ZM32.9,168.38h88.19v-38.64H32.9v38.64Z"/>
+      </g>
+      <g id="Group_6069" data-name="Group 6069">
+        <path id="Path_15051" data-name="Path 15051" class="cls-1" d="M117.72,129.74h-29.68v-12.05h29.67v12.05ZM90.18,127.61h25.41v-7.78h-25.41v7.78Z"/>
+      </g>
+      <g id="Group_6070" data-name="Group 6070">
+        <path id="Path_15052" data-name="Path 15052" class="cls-1" d="M110.01,170.5h-16.45v-25.27h16.45v25.27ZM95.69,168.38h12.19v-21h-12.19v21Z"/>
+      </g>
+      <g id="Group_6071" data-name="Group 6071">
+        <rect id="Rectangle_1127" data-name="Rectangle 1127" class="cls-1" x="5.23" y="168.37" width="137.18" height="2.13"/>
+      </g>
+      <g id="Group_6074" data-name="Group 6074">
+        <g id="Group_6072" data-name="Group 6072">
+          <path id="Path_15053" data-name="Path 15053" class="cls-1" d="M93.57,97.45l-.16-5.19,5.62-3-10.8-14.03,8.96-2.26,19.34,10.72c5.87-2.21,57.7-21.66,64.9-21.29,6.9.37,12.31,4.19,13.16,6.05.28.51.23,1.14-.12,1.61-.04.06-5.02,5.98-42.26,16.51-11.39,3.22-30.34,8.46-33.47,8.63h0s-25.17,2.25-25.17,2.25ZM95.59,93.52l.05,1.61,23.09-2.06h.03c.69-.06,5.34-.79,32.87-8.57,30.6-8.65,39.12-14.18,40.82-15.48-3.07-2.75-7.01-4.34-11.13-4.5h-.18c-6.44,0-48.49,15.35-64.31,21.33l-.47.18-19.47-10.8-4.99,1.26,10.35,13.45-6.66,3.56Z"/>
+        </g>
+        <g id="Group_6073" data-name="Group 6073">
+          <path id="Path_15054" data-name="Path 15054" class="cls-1" d="M154.03,90.96l3.71-7.85,1.93.91-1.77,3.75,10.54-2.7,1.38-5.46,2.07.52-1.69,6.69-16.16,4.14Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

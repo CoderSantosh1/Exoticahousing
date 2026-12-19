@@ -8,7 +8,7 @@ import { Spinner } from "./ui";
 const control = "block w-full border-b border-[#ccc] text-[16px] leading-[24px] text-[#606060] outline-none placeholder:text-[14px]";
 const group = "relative mb-[45px] max-md:mb-[30px]";
 
-export default function ContactForm({ pageurl, robot = false }: { pageurl: string; robot?: boolean }) {
+export default function ContactForm({ pageurl, robot = false, captcha: check = true }: { pageurl: string; robot?: boolean; captcha?: boolean }) {
   const captcha = useRecaptcha();
   const [errors, setErrors] = useState<Errors>({});
   const [busy, setBusy] = useState(false);
@@ -17,7 +17,9 @@ export default function ContactForm({ pageurl, robot = false }: { pageurl: strin
     e.preventDefault();
     const data = new FormData(e.currentTarget);
     const found = checkLead(data);
-    if (robot) {
+    if (!check) {
+      // this page has no security check
+    } else if (robot) {
       if (!captcha.token()) found.captcha = "This field is required";
     } else if (!String(data.get("math_captcha") ?? "").trim()) found.math_captcha = "Please solve the security question";
     setErrors(found);
@@ -63,7 +65,7 @@ export default function ContactForm({ pageurl, robot = false }: { pageurl: strin
             {error("agreement")}
           </div>
         </div>
-        {robot ? (
+        {!check ? null : robot ? (
           <div className="relative m-0 mt-[10px] mb-0 w-full px-3 max-md:mt-[17px]">
             <div ref={captcha.box} className="h-[78px] max-md:origin-top-left max-md:scale-80" />
             {error("captcha")}

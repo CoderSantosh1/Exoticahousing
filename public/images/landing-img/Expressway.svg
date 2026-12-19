@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g id="Group_6060" data-name="Group 6060">
+    <g id="Group_6059" data-name="Group 6059">
+      <g id="Group_6058" data-name="Group 6058">
+        <line id="Line_1711" data-name="Line 1711" class="cls-1" x1="3.06" y1="151.19" x2="58.73" y2="51.55"/>
+        <line id="Line_1712" data-name="Line 1712" class="cls-1" x1="141.27" y1="51.55" x2="196.94" y2="151.19"/>
+        <line id="Line_1713" data-name="Line 1713" class="cls-1" x1="78.86" y1="51.55" x2="51.75" y2="151.19"/>
+        <line id="Line_1714" data-name="Line 1714" class="cls-1" x1="125.33" y1="51.55" x2="152.44" y2="151.19"/>
+        <line id="Line_1715" data-name="Line 1715" class="cls-1" x1="45.9" y1="74.52" x2="72.61" y2="74.52"/>
+        <line id="Line_1716" data-name="Line 1716" class="cls-1" x1="135.88" y1="90.33" x2="162.94" y2="90.33"/>
+        <line id="Line_1717" data-name="Line 1717" class="cls-1" x1="23.45" y1="114.69" x2="61.68" y2="114.69"/>
+        <line id="Line_1718" data-name="Line 1718" class="cls-1" x1="60.14" y1="74.52" x2="42.56" y2="114.69"/>
+        <line id="Line_1719" data-name="Line 1719" class="cls-1" x1="149.41" y1="90.33" x2="174.02" y2="151.19"/>
+        <line id="Line_1720" data-name="Line 1720" class="cls-1" x1="162.94" y1="123.78" x2="181.62" y2="123.78"/>
+        <line id="Line_1721" data-name="Line 1721" class="cls-1" x1="100" y1="55.51" x2="100" y2="60.4"/>
+        <line id="Line_1722" data-name="Line 1722" class="cls-1" x1="100" y1="65.95" x2="100" y2="75.59"/>
+        <line id="Line_1723" data-name="Line 1723" class="cls-1" x1="100" y1="82.42" x2="100" y2="98.25"/>
+        <line id="Line_1724" data-name="Line 1724" class="cls-1" x1="100" y1="113.31" x2="100" y2="145.05"/>
+      </g>
+    </g>
+  </g>
+</svg>
