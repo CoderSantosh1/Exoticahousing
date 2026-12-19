@@ -1,8 +1,11 @@
-import { Hl, Pill, Section, SectionHead } from "@/components/ui";
-import { AboutCollage, AwardCards, BankMarquee, ContactSection, FeatureCards, IconList, MediaSplit, PageBanner, Timeline } from "@/components/sections";
-import { awards } from "@/lib/data/awards";
-import { aboutImages, journey } from "@/lib/data/about";
-import { stats } from "@/lib/data/home";
+import Banner from "@/components/tw/Banner";
+import ContactForm from "@/components/tw/ContactForm";
+import Journey from "@/components/tw/Journey";
+import Purpose from "@/components/tw/Purpose";
+import Shell from "@/components/tw/Shell";
+import { ArrowLink, Reveal } from "@/components/tw/ui";
+import schema from "@/content/schema-about.json";
+import "../tw.css";
 
 export const metadata = {
   title: "About Exotica Housing | Real Estate Developer in Delhi NCR",
@@ -13,62 +16,64 @@ export const metadata = {
 
 export default function About() {
   return (
-    <>
-      <PageBanner
-        desktop="/images/about-banner.webp"
-        mobile="/images/mob-about%20us-banner.webp"
-        alt="About Exotica Housing and its real estate developments"
-        title={<>Where Design Meets <Hl>Innovation</Hl></>}
-        crumb={[{ label: "About Us" }]}
-      />
+    <Shell path="/about" schema={schema}>
+      <Banner title="Where Design Meets Innovation" desktop="/images/about-banner.webp" mobile="/images/mob-about%20us-banner.webp" alt="About Exotica Housing and its real estate developments" upper />
 
-      <Section tone="white" className="about2">
-        <AboutCollage
-          title={<>A vision. A commitment. <br />A legacy in the <Hl>making.</Hl></>}
-          images={aboutImages}
-        >
-          <p className="prose">
-            At Exotica, we believe a home is not just a structure; it’s a canvas where dreams take shape, families grow, and legacies are built. With each project, we’ve etched our commitment into the skyline of Delhi/NCR, becoming a name synonymous with trust, quality, and refined living.
-          </p>
-          <IconList items={stats} />
-        </AboutCollage>
-      </Section>
-
-      <Section tone="light">
-        <MediaSplit variant="arch" ratio="4 / 4.4" label="Our Purpose" title={<>Driven by purpose. <br /><Hl>Defined by passion.</Hl></>} image="/images/Driven-banner.webp" alt="Exotica Housing leadership and vision for quality real estate development">
-          <p className="prose">
-            From humble beginnings to iconic landmarks, our journey has been guided by a singular belief, that excellence is not an act, but a habit. Every home we craft is a reflection of this philosophy, blending timeless design with modern sensibilities.
-          </p>
-        </MediaSplit>
-        <div className="mt-xl">
-          <MediaSplit reverse label="Our Vision" title={<>Vision with a <Hl>heartbeat.</Hl></>} image="/images/about1hover.webp" alt="Exotica Housing residential development and community spaces">
-            <p className="prose">
-              We envision a future where every Exotica project becomes a living testament to what’s possible when passion meets purpose. As we explore new horizons in construction and design, our mission remains constant: to offer homes that enrich lives and elevate lifestyles.
-            </p>
-          </MediaSplit>
+      <div className="bg-sand py-20 max-lg:py-10">
+        <div className="wrap">
+          <Reveal as="h2" className="title">
+            A vision. A commitment. <br /> A legacy in the making.
+          </Reveal>
+          <div className="mx-[-12px] mt-[50px] flex flex-wrap max-lg:mt-0">
+            <div className="m-0 w-full px-3 lg:w-1/3" />
+            <div className="m-0 w-full px-3 lg:w-1/3">
+              <Reveal as="p">At Exotica, we believe a home is not just a structure; it’s a canvas where dreams take shape, families grow, and legacies are built. With each project, we’ve etched our commitment into the skyline of Delhi/NCR, becoming a name synonymous with trust, quality, and refined living.</Reveal>
+            </div>
+            <div className="m-0 w-full px-3 lg:w-1/3">
+              <Reveal as="p">From humble beginnings to iconic landmarks, our journey has been guided by a singular belief, that excellence is not an act, but a habit. Every home we craft is a reflection of this philosophy, blending timeless design with modern sensibilities.</Reveal>
+            </div>
+          </div>
         </div>
-      </Section>
+      </div>
 
-      <Section tone="white">
-        <SectionHead center label="Since 2005" title="Exotica's Life Journey" text="A living space is never just walls and windows; it’s where dreams are nurtured, milestones celebrated, and legacies take root. Driven by design, trust, and purpose, our journey has been about creating spaces that reflect how people aspire to live and work in today’s world." />
-        <Timeline items={journey} />
-      </Section>
+      <Purpose />
 
-      <Section tone="light">
-        <SectionHead center label="By the numbers" title="Two decades of trust" />
-        <FeatureCards items={stats.map((s) => ({ icon: s.icon, title: `${s.value} ${s.label}`, text: s.text }))} />
-      </Section>
-
-      <Section tone="white">
-        <SectionHead center label="Recognition" title="Recognition & Awards" text="Every award we've earned is a reminder of the trust our customers place in us. These recognitions celebrate the quality we build with, the timelines we honour, and the experiences we strive to create in every project." />
-        <AwardCards items={awards.slice(0, 4)} />
-        <div className="center mt-l">
-          <Pill href="/awards" variant="outline">Explore our awards</Pill>
+      <div className="bg-sand pb-20 max-lg:pb-10">
+        <div className="wrap">
+          <Reveal as="h2" className="title">Exotica&apos;s Life Journey</Reveal>
+          <div className="mx-[-12px] flex flex-wrap">
+            <div className="m-0 w-full px-3 lg:w-5/12">
+              <Reveal as="p">A living space is never just walls and windows; it’s where dreams are nurtured, milestones celebrated, and legacies take root. Driven by design, trust, and purpose, our journey has been about creating spaces that reflect how people aspire to live and work in today’s world.</Reveal>
+            </div>
+          </div>
+          <Journey />
         </div>
-      </Section>
+      </div>
 
-      <BankMarquee />
-      <ContactSection idPrefix="about" />
-    </>
+      <div className="h-screen bg-[url(/images/awards.webp)] bg-cover bg-center bg-no-repeat py-20 max-lg:py-10 max-md:h-[400px]">
+        <div className="wrap relative h-full">
+          <Reveal as="h2" className="title text-white">Recognition &amp; Awards</Reveal>
+          <Reveal as="p" className="text-[#ffffffc9]!">
+            Every award we&apos;ve earned is a reminder of the trust our customers place in us. <br />
+            These recognitions celebrate the quality we build with, the timelines we honour, and
+            <br /> the experiences we strive to create in every project.
+          </Reveal>
+          <span className="absolute right-[15px] bottom-0 flex max-md:right-[30px]">
+            <ArrowLink href="/awards" light>EXPLORE OUR AWARDS</ArrowLink>
+          </span>
+        </div>
+      </div>
+
+      <div className="pt-20 pb-[45px] max-lg:py-10">
+        <div className="wrap max-md:pb-[90px]">
+          <h2 className="title text-center">We will answer all<br /> your questions</h2>
+          <div className="mx-[-12px] flex flex-wrap">
+            <div className="w-full px-3 lg:w-10/12">
+              <ContactForm pageurl="https://exoticahousing.in/about" robot />
+            </div>
+          </div>
+        </div>
+      </div>
+    </Shell>
   );
 }

@@ -1,0 +1,95 @@
+{
+  "areas": [
+    {
+      "img": "/images/slide1.webp",
+      "alt": "Community welfare activity organised by Exotica Housing",
+      "title": "Education",
+      "text": "Supporting educational institutions, learning initiatives, and nurturing talent among underprivileged youth to enable brighter futures."
+    },
+    {
+      "img": "/images/slide2.webp",
+      "alt": "Community support and social welfare initiative by Exotica Housing",
+      "title": "Healthcare",
+      "text": "Providing vaccinations and health education to the children of construction workers, with a focus on maternal and child wellness."
+    },
+    {
+      "img": "/images/slide3.webp",
+      "alt": "Community development initiative by Exotica Housing",
+      "title": "Environment",
+      "text": "Reducing our environmental footprint by embracing green practices, conserving resources, and encouraging eco-conscious living."
+    },
+    {
+      "img": "/images/empowering-women.webp",
+      "alt": "Women empowerment initiative by Exotica Housing",
+      "title": "Empowering Women",
+      "text": "Skilling and uplifting women with livelihood opportunities, empowering them to support their families and shape their futures."
+    },
+    {
+      "img": "/images/children%E2%80%99s-development.webp",
+      "alt": "Initiative supporting children's development by Exotica Housing",
+      "title": "Children's Day",
+      "text": "Creating safe, nurturing spaces such as crèches for the children of our construction labourers, ensuring care while parents work."
+    }
+  ],
+  "albums": [
+    {
+      "img": "/images/childrensdaycelebration.webp",
+      "alt": "Children's Day celebration organised by Exotica Housing",
+      "title": "Children’s Day Celebrations",
+      "photos": [
+        "/images/csr/childrensdaycelebration.webp",
+        "/images/csr/children-day/1.webp",
+        "/images/csr/children-day/3.webp",
+        "/images/csr/children-day/4.webp",
+        "/images/csr/children-day/5.webp",
+        "/images/csr/children-day/6.webp",
+        "/images/csr/children-day/7.webp",
+        "/images/csr/children-day/8.webp",
+        "/images/csr/children-day/9.webp",
+        "/images/csr/children-day/10.webp",
+        "/images/csr/children-day/11.webp",
+        "/images/csr/children-day/12.webp",
+        "/images/csr/children-day/13.webp",
+        "/images/csr/children-day/14.webp",
+        "/images/csr/children-day/15.webp",
+        "/images/csr/children-day/16.webp",
+        "/images/csr/children-day/17.webp",
+        "/images/csr/children-day/18.webp",
+        "/images/csr/children-day/19.webp",
+        "/images/csr/children-day/20.webp"
+      ]
+    },
+    {
+      "img": "/images/blanket-dist.webp",
+      "alt": "Blanket distribution drive by Exotica Housing for community support",
+      "title": "Blanket Distribution to Workers",
+      "photos": [
+        "/images/csr/blanket-dist.webp",
+        "/images/csr/blanket-distribution/1.webp",
+        "/images/csr/blanket-distribution/2.webp",
+        "/images/csr/blanket-distribution/3.webp",
+        "/images/csr/blanket-distribution/4.webp",
+        "/images/csr/blanket-distribution/6.webp",
+        "/images/csr/blanket-distribution/7.webp",
+        "/images/csr/blanket-distribution/8.webp",
+        "/images/csr/blanket-distribution/9.webp"
+      ]
+    },
+    {
+      "img": "/images/christmas.webp",
+      "alt": "Christmas celebration organised as part of Exotica Housing's CSR activities",
+      "title": "Christmas Celebrations 2018",
+      "photos": [
+        "/images/csr/christmas.webp",
+        "/images/csr/chirstmas/2.webp",
+        "/images/csr/chirstmas/3.webp",
+        "/images/csr/chirstmas/4.webp",
+        "/images/csr/chirstmas/5.webp",
+        "/images/csr/chirstmas/6.webp",
+        "/images/csr/chirstmas/7.webp",
+        "/images/csr/chirstmas/8.webp",
+        "/images/csr/chirstmas/9.webp"
+      ]
+    }
+  ]
+}

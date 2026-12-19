@@ -1,7 +1,8 @@
-import { Hl, Section, SectionHead } from "@/components/ui";
-import { BankMarquee, ContactSection, PageBanner, PropertyCards, TestimonialCards } from "@/components/sections";
-import { testimonials } from "@/lib/data/home";
-import { residential } from "@/lib/data/site";
+import Banner from "@/components/tw/Banner";
+import ProjectGrid from "@/components/tw/ProjectGrid";
+import Shell from "@/components/tw/Shell";
+import { Reveal } from "@/components/tw/ui";
+import "../tw.css";
 
 export const metadata = {
   title: "Residential Projects in Noida & NCR | Exotica Housing",
@@ -11,17 +12,14 @@ export const metadata = {
 
 export default function Residential() {
   return (
-    <>
-      <PageBanner video="/video/homevideo.mp4" desktop="/images/fresco/fresco-hd.webp" alt="Exotica Housing residential projects" title={<>Where Everyday Living Meets the <Hl>Extraordinary</Hl></>} crumb={[{ label: "Residential" }]} />
-      <Section tone="light">
-        <div className="residential-projects">
-          <SectionHead center label="Delivered Projects" title="Here, memories find their address." text="Step into a space where every corner holds a memory, every moment echoes with laughter, and every dream finally feels at home." />
-          <PropertyCards items={residential} layout="grid" />
+    <Shell path="/residential">
+      <Banner title="Where Everyday Living Meets the Extraordinary" video="/video/homevideo.mp4" />
+      <div className="overflow-hidden py-20 max-lg:py-10 max-md:pb-[45px]">
+        <div className="wrap">
+          <Reveal as="h2" className="title">Here, memories find their address.</Reveal>
+          <ProjectGrid />
         </div>
-      </Section>
-      <TestimonialCards items={testimonials} />
-      <BankMarquee />
-      <ContactSection idPrefix="res" />
-    </>
+      </div>
+    </Shell>
   );
 }

@@ -1,0 +1,88 @@
+/* Tailwind for the pages rebuilt as React components.
+   Preflight is left out on purpose: the base below matches the live site's defaults. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@font-face{font-family:'Freight-BigBold';src:url(/fonts/Freight-BigBold.woff2) format('woff2'),url(/fonts/Freight-BigBold.woff) format('woff');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Freight-BigLight';src:url(/fonts/Freight-BigLight.woff2) format('woff2'),url(/fonts/Freight-BigLight.woff) format('woff');font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:'BentonSans';src:url(/fonts/BentonSans-Regular.woff2) format('woff2'),url(/fonts/BentonSans-Regular.woff) format('woff');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'BentonSans-bold';src:url(/fonts/BentonSans-Bold.woff2) format('woff2'),url(/fonts/BentonSans-Bold.woff) format('woff');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'BentonSans-light';src:url(/fonts/BentonSans-Light.woff2) format('woff2'),url(/fonts/BentonSans-Light.woff) format('woff');font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:'BentonSans-medium';src:url(/fonts/BentonSans-Medium.woff2) format('woff2'),url(/fonts/BentonSans-Medium.woff) format('woff');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Optima';src:url(/fonts/Optima.woff) format('woff');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Optima';src:url(/fonts/Optima-Medium.woff) format('woff');font-weight:500;font-style:normal;font-display:swap}
+
+@theme {
+  --breakpoint-sm: 576px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 992px;
+  --breakpoint-xl: 1200px;
+  --breakpoint-2xl: 1400px;
+  --color-sand: #efe7e3;
+  --color-rule: #acaba9;
+  --font-benton: "BentonSans";
+  --font-freight: "Freight-BigLight";
+  --font-optima: "Optima";
+
+  @keyframes fade-up { from { opacity: 0; transform: translate3d(0, 100%, 0); } to { opacity: 1; transform: translate3d(0, 0, 0); } }
+  @keyframes nav-enter { from { transform: translateY(-40px); } to { transform: translateY(0); } }
+  @keyframes nav-dark { from { opacity: 0; transform: translateY(-100%); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes scroll-line {
+    0% { transform-origin: 50% 100%; transform: scaleY(1); }
+    50% { transform-origin: 50% 100%; transform: scaleY(0); }
+    50.0001% { transform-origin: 50% 0; transform: scaleY(0); }
+    to { transform-origin: 50% 0; transform: scaleY(1); }
+  }
+  @keyframes marquee { to { transform: translateX(-50%); } }
+  @keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes pop-up { from { transform: translateY(25px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+  @keyframes spin-ring { to { transform: rotate(360deg); } }
+}
+
+@layer base {
+  *, ::before, ::after { box-sizing: border-box; border: 0 solid; }
+  * { margin: 0 auto; padding: 0; }
+  html { overflow-x: clip; }
+  body { margin: 0; font-family: "BentonSans"; font-size: 16px; line-height: 1.5; color: #212529; background: #fff; overflow-x: clip; }
+  h1, h2, h3, h4, h5, h6 { margin-top: 0; margin-bottom: 0.5rem; font-family: "Freight-BigLight"; font-weight: 500; line-height: 1.2; }
+  h3 { font-size: 40px; }
+  h4 { font-size: 1.5rem; }
+  h5 { font-size: 1.25rem; }
+  p { margin-top: 0; margin-bottom: 1rem; font-family: "Optima"; font-size: 18px; color: #474747; }
+  p:last-child { margin-bottom: 0; }
+  a { color: inherit; text-decoration: none; transition: all 0.2s ease; }
+  img { width: 100%; object-fit: cover; vertical-align: middle; }
+  svg { vertical-align: middle; }
+  ul { list-style: none; }
+  label { display: inline-block; }
+  b, strong { font-weight: bolder; }
+  button, input, textarea { font: inherit; color: inherit; background: transparent; border-radius: 0; }
+  button { cursor: pointer; }
+  textarea { resize: vertical; }
+  ::placeholder { color: #606060; }
+  @media (width < 992px) { p br { display: none; } }
+}
+
+/* Same widths as the live site's .container */
+@utility wrap {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: 12px;
+  @media (width >= 576px) { max-width: 540px; }
+  @media (width >= 768px) { max-width: 720px; }
+  @media (width >= 992px) { max-width: 960px; }
+  @media (width >= 1200px) { max-width: 1140px; }
+  @media (width >= 1400px) { max-width: 1320px; }
+  @media (width < 768px) { padding-inline: 30px; }
+}
+
+/* Large section heading (.h2 on the live site) */
+@utility title {
+  font-size: 70px;
+  line-height: 1;
+  margin-bottom: 20px;
+  & br { @media (width < 992px) { display: none; } }
+  @media (width < 992px) { font-size: 45px; }
+  @media (width < 768px) { font-size: 32px; }
+}

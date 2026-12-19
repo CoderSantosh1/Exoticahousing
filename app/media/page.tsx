@@ -1,5 +1,8 @@
-import { Hl } from "@/components/ui";
-import { MediaTabs, PageBanner } from "@/components/sections";
+import Banner from "@/components/tw/Banner";
+import MediaTabs from "@/components/tw/MediaTabs";
+import Shell from "@/components/tw/Shell";
+import media from "@/content/media-items.json";
+import "../tw.css";
 
 export const metadata = {
   title: "Exotica Housing Media | News, Events & Updates",
@@ -9,9 +12,13 @@ export const metadata = {
 
 export default function Media() {
   return (
-    <>
-      <PageBanner desktop="/images/event-banner.webp" mobile="/images/event-banner.webp" alt="Exotica Housing event at a modern venue" title={<>News, Events &amp; <Hl>Media</Hl></>} crumb={[{ label: "Media" }]} />
-      <MediaTabs />
-    </>
+    <Shell path="/media">
+      <Banner title="Media" desktop="/images/media_banner.webp" mobile="/images/media_banner_mob.webp" alt="Media coverage and news updates about Exotica Housing" upper col="lg:w-1/2" />
+      <div className="overflow-hidden bg-sand py-20 max-lg:py-10 max-md:pb-[45px]">
+        <div className="wrap">
+          <MediaTabs {...media} />
+        </div>
+      </div>
+    </Shell>
   );
 }

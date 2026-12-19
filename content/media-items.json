@@ -1,0 +1,126 @@
+{
+  "coverage": [
+    {
+      "href": "https://www.tribuneindia.com/news/business/exotica-one-32-noidas-premium-it-commercial-project-set-to-redefine-sector-132/",
+      "img": "/images/news/the_tribune.jpg",
+      "alt": "The Tribune media coverage related to Exotica Housing",
+      "name": "Tribune India"
+    },
+    {
+      "href": "https://www.business-standard.com/content/specials/top-luxury-its-ites-projects-in-noida-exotica-one32-leads-the-pack-125120900716_1.html",
+      "img": "/images/news/business-standard.jpg",
+      "alt": "Business Standard media coverage related to Exotica Housing",
+      "name": "Business Standard"
+    },
+    {
+      "href": "https://theprint.in/ani-press-releases/exotica-one-32-noidas-premium-it-commercial-project-set-to-redefine-sector-132/2800085/",
+      "img": "/images/news/theprint.jpg",
+      "alt": "ThePrint media coverage related to Exotica Housing",
+      "name": "The Print"
+    },
+    {
+      "href": "https://www.hindustantimes.com/genesis/exotica-one32-commercial-project-in-noida-integrates-ai-enabled-technology-101766038682875.html",
+      "img": "/images/news/hindustantimes.jpg",
+      "alt": "Hindustan Times media coverage related to Exotica Housing",
+      "name": "Hindustantimes"
+    },
+    {
+      "href": "https://news.abplive.com/brand-wire/exotica-one32-the-future-of-high-end-luxury-office-spaces-in-noida-1823386",
+      "img": "/images/news/abplive.jpg",
+      "alt": "ABP Live news coverage related to Exotica Housing",
+      "name": "Abplive"
+    },
+    {
+      "href": "https://www.aninews.in/news/business/exotica-one-32-noidas-premium-it-amp-commercial-project-set-to-redefine-sector-13220251206174615/",
+      "img": "/images/news/ani.jpg",
+      "alt": "ANI news coverage related to Exotica Housing",
+      "name": "Ani News"
+    },
+    {
+      "href": "https://www.instagram.com/p/DUrm7i4jTl-/?igsh=MWZkYnQyMmxjZmNvYw%3D%3D",
+      "img": "/images/news/instagram.jpg",
+      "alt": "Instagram media coverage related to Exotica Housing",
+      "name": "Instagram"
+    },
+    {
+      "href": "https://dwello.in/news/noidas-next-big-project-exotica-housing-plans-500-crore-commercial-development",
+      "img": "/images/news/dwello.jpg",
+      "alt": "Dwello media coverage related to Exotica Housing",
+      "name": "Dwello"
+    },
+    {
+      "href": "https://urbanacres.in/exotica-housing-expands-with-noida-commercial-project/",
+      "img": "/images/news/urbanacres.jpg",
+      "alt": "Urban Acres media coverage related to Exotica Housing",
+      "name": "Urbanacres"
+    },
+    {
+      "href": "https://x.com/EconomicTimes/status/2022964149970497971",
+      "img": "/images/news/twitter.jpg",
+      "alt": "Twitter media coverage related to Exotica Housing",
+      "name": "Twitter"
+    },
+    {
+      "href": "https://www.msn.com/en-in/money/topstories/ncr-s-exotica-housing-plans-500-crore-commercial-development-in-noida/ar-AA1WcObH?ocid=finance-verthp-feeds",
+      "img": "/images/news/msn.jpg",
+      "alt": "MSN media coverage related to Exotica Housing",
+      "name": "MSN"
+    }
+  ],
+  "news": [
+    {
+      "full": "/uploads/news/the-times-of-india-october-11-2025.jpeg",
+      "thumb": "/uploads/news/the-times-of-india-october-11-2025.webp"
+    },
+    {
+      "full": "/uploads/news/l1.webp",
+      "thumb": "/uploads/news/1.webp"
+    },
+    {
+      "full": "/uploads/news/l4.webp",
+      "thumb": "/uploads/news/4.webp"
+    },
+    {
+      "full": "/uploads/news/l5.webp",
+      "thumb": "/uploads/news/5.webp"
+    },
+    {
+      "full": "/uploads/news/l2.webp",
+      "thumb": "/uploads/news/2.webp"
+    },
+    {
+      "full": "/uploads/news/l3.webp",
+      "thumb": "/uploads/news/3.webp"
+    },
+    {
+      "full": "/uploads/news/l6.webp",
+      "thumb": "/uploads/news/6.webp"
+    },
+    {
+      "full": "/uploads/news/l7.webp",
+      "thumb": "/uploads/news/7.webp"
+    }
+  ],
+  "events": [
+    {
+      "href": "/events-gallery?event_category_id=2",
+      "img": "/uploads/events/11.webp",
+      "date": "21 Aug 2018",
+      "title": "Senior Citizens Day"
+    },
+    {
+      "href": "/events-gallery?event_category_id=1",
+      "img": "/uploads/events/1.webp",
+      "date": "01 Jun 2017",
+      "title": "Corporate Warriors"
+    }
+  ],
+  "videos": [
+    "https://www.youtube.com/embed/Kjx1jm6m3SA",
+    "https://www.youtube.com/embed/XKPNvUv8Gt0",
+    "https://www.youtube.com/embed/oNOiWyadBnw",
+    "https://www.youtube.com/embed/bnnec8V5ET4",
+    "https://www.youtube.com/embed/UNQfaW4Y8T4",
+    "https://www.youtube.com/embed/BpZGYw-q-uo"
+  ]
+}

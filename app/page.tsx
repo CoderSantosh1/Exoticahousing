@@ -1,26 +1,15 @@
-import { splitNode } from "@/components/motion/split";
-import { EnquireButton } from "@/components/ui/EnquireButton";
-import { ArrowRight, Check } from "@/components/ui/Icons";
-import { Hl, Pill, Section, SectionHead } from "@/components/ui";
-import {
-  AboutCollage,
-  AwardCards,
-  BankMarquee,
-  ContactSection,
-  FocusPanels,
-  One32Showcase,
-  HeroSlider,
-  IconList,
-  NewsCards,
-  ProjectIndex,
-  TestimonialCards,
-  type HeroSlide,
-} from "@/components/sections";
-import { awards } from "@/lib/data/awards";
-import { focus, heroSlides, heroVideo, homeAboutImages, homeNews, marqueeWords, one32Highlights, stats, testimonials } from "@/lib/data/home";
-import { residential, RERA_ONE32 } from "@/lib/data/site";
-import Link from "next/link";
-import TextMarquee from "@/components/motion/TextMarquee";
+import Banks from "@/components/tw/Banks";
+import ContactForm from "@/components/tw/ContactForm";
+import Footer from "@/components/tw/Footer";
+import Header from "@/components/tw/Header";
+import Hero from "@/components/tw/Hero";
+import Popups from "@/components/tw/Popups";
+import Projects from "@/components/tw/Projects";
+import SmoothScroll from "@/components/tw/SmoothScroll";
+import Together from "@/components/tw/Together";
+import { ArrowLink, Video } from "@/components/tw/ui";
+import Welcome from "@/components/tw/Welcome";
+import "./tw.css";
 
 export const metadata = {
   title: "Top builder in Sector 63 Noida - Exotica Housing",
@@ -31,108 +20,56 @@ export const metadata = {
   openGraph: { url: "/", title: "Top builder in Sector 63 Noida - Exotica Housing" },
 };
 
-// Hero titles are split into letters here, on the server, so the letter animation
-// never causes a hydration mismatch.
-function heroTitle(a: string, b: string) {
-  return splitNode(
-    <p className="hero__title">
-      <span className="hero__line hero__line--1">{a}</span>
-      <span className="hero__line hero__line--2">
-        It&apos;s our <Hl>{b}</Hl>
-      </span>
-    </p>,
-    "chars"
-  );
-}
-
-const enquire = <EnquireButton>Enquire Now</EnquireButton>;
-
-
-const slides: HeroSlide[] = heroSlides.map((s) => ({ desktop: s.desktop, mobile: s.mobile, alt: s.alt, title: heroTitle(s.line1, s.accent), cta: enquire }));
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "Exotica Housing",
+  url: "https://exoticahousing.in/",
+  logo: "https://exoticahousing.in/images/exotica-white.svg",
+  contactPoint: { "@type": "ContactPoint", telephone: "8010137137", contactType: "customer service", areaServed: "IN", availableLanguage: "en" },
+  sameAs: ["https://www.facebook.com/exoticahousing/", "https://www.instagram.com/exoticahousing?igsh=MTJwcGJsbmVzODl4ag=="],
+};
 
 export default function Home() {
   return (
     <>
-      <HeroSlider
-        slides={slides}
-        label="Creating Space for Life"
-        video={heroVideo}
-      />
-      <TextMarquee words={marqueeWords} />
+      {/* icon font used by the arrows and social buttons */}
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <SmoothScroll />
+      <Header />
+      <main>
+        <Hero />
+        <Welcome />
+        <Projects />
 
-      <Section tone="white" className="about2">
-        <AboutCollage
-          as="h1"
-          title={<>Welcome to the <br />world of <Hl>Exotica.</Hl></>}
-          images={homeAboutImages}
-        >
-          <p className="prose">
-            With over two decades of excellence, Exotica has redefined luxury living across Delhi/NCR. From the very first blueprint to the final brick, our commitment has been unwavering to create homes that don’t just shelter, but inspire. Each of our creations is a symphony of architecture, comfort, and craftsmanship, designed to delight, and built to endure.
-          </p>
-          <IconList items={stats} />
-          <Pill href="/about">Get to know the Exotica</Pill>
-        </AboutCollage>
-      </Section>
-
-      <Section tone="light">
-        <SectionHead
-          label="What We Do"
-          title={<>Our Main <Hl>Focus</Hl></>}
-          aside={<p className="focus-intro">From landmark homes to future-ready business spaces and the communities around them, this is where Exotica puts its heart.</p>}
-        />
-        <FocusPanels items={focus} />
-      </Section>
-
-      <One32Showcase
-        label="Commercial & IT/ITES"
-        title={<>Exotica One32, <br /><Hl>Sector 132 Noida</Hl></>}
-        text="A new chapter in commercial excellence is unfolding as Exotica’s iconic commercial destination is on the horizon. Strategically located and designed for the future, this is where aspirations will find their stage."
-        actions={
-          <>
-            <Pill href="/exotica-one32/">Book your space</Pill>
-            <span className="rera-chip rera-chip--light"><Check /> RERA No. {RERA_ONE32}</span>
-          </>
-        }
-        image="/images/Banner-one32-23.webp"
-        alt="Exotica One32 premium office spaces, Noida Expressway"
-        highlights={one32Highlights}
-      />
-
-      <Section tone="light">
-        <SectionHead
-          label="Our Properties"
-          title={<>Explore Our Residential <Hl>Projects</Hl></>}
-          aside={
-            <div className="pindex-aside">
-              {/* <p>At Exotica, we believe that luxury lies in the details. No matter what your destination is, your journey begins here.</p> */}
-              <Link href="/residential" className="text-link">View all projects <ArrowRight /></Link>
+        <div className="relative h-screen before:absolute before:left-0 before:top-0 before:h-full before:w-full before:bg-[#0000003b] before:content-['']">
+          <Video src="/video/Commercial.mp4" className="h-full w-full object-cover" />
+          <div className="wrap absolute inset-x-0 top-0 flex h-full flex-col items-center justify-center">
+            <h2 className="title text-white max-md:text-center">COMMERCIAL &amp; IT/ITES</h2>
+            <ArrowLink href="/exotica-one32/" light>BOOK YOUR SPACE</ArrowLink>
+            <div className="absolute bottom-[60px] right-0 w-[360px] rounded-[15px] bg-white/37 px-[30px] py-[15px] text-left text-[15px] leading-[1.5] text-white backdrop-blur-[10px] [font-family:'HelveticaNeue'] max-lg:bottom-5 max-lg:left-5 max-lg:right-5 max-lg:w-auto">
+              A new chapter in commercial excellence is unfolding as Exotica’s iconic commercial destination is on the horizon. Strategically located and designed for the future, this is where aspirations will find their stage.
             </div>
-          }
-        />
-        <ProjectIndex items={residential} />
-      </Section>
+          </div>
+        </div>
 
-      <Section tone="white">
-        <SectionHead
-          center
-          label="Recognition"
-          title="Awards & Recognition"
-          text="Every award we've earned is a reminder of the trust our customers place in us."
-          aside={<Link href="/awards" className="text-link">View All Awards <ArrowRight /></Link>}
-        />
-        <AwardCards items={awards.slice(0, 4)} />
-      </Section>
+        <Banks />
+        <Together />
 
-      <TestimonialCards items={testimonials} />
-
-      <Section tone="white">
-        <SectionHead center label="Media" title={<>Latest News <Hl>&amp; Events</Hl></>} text="Together, we create more than spaces. We create stories." />
-        <NewsCards items={homeNews} />
-        <div className="center mt-l" data-anim="fade"><Pill href="/media" variant="outline">View All Media</Pill></div>
-      </Section>
-
-      <BankMarquee />
-      <ContactSection idPrefix="home" />
+        <div className="py-20 max-lg:py-10">
+          <div className="wrap max-lg:pb-10 max-md:pb-[107px]">
+            <h2 className="title text-center">We will answer all<br /> your questions</h2>
+            <div className="mx-[-12px] flex flex-wrap">
+              <div className="w-full px-3 lg:w-10/12">
+                <ContactForm pageurl="https://exoticahousing.in/" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+      <Footer />
+      <Popups pageurl="https://exoticahousing.in/" />
     </>
   );
 }

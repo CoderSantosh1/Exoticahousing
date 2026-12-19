@@ -13,6 +13,11 @@ export async function POST(req: Request) {
   if (!fd) return json({ status: "error", message: "The form couldn't be read. Refresh the page and try again." }, 400);
   if (String(fd.get("website") || "")) return json({ status: "success" }); // honeypot: silently accept bots
 
+  // home page "Security Check: What is 17 + 9 ?" (same question as the old site)
+  if (fd.has("math_captcha") && String(fd.get("math_captcha")).trim() !== "26") {
+    return json({ status: "error", message: "The security check answer is wrong. Try again." }, 422);
+  }
+
   const values = readEnquiry(fd);
   const errors = validateEnquiry(values);
   const first = Object.values(errors)[0];

@@ -1,0 +1,22 @@
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Exotica Housing",
+  "url": "https://exoticahousing.in/",
+  "logo": "https://exoticahousing.in/images/exotica-white.svg",
+  "contactPoint": {
+   "@type": "ContactPoint",
+   "telephone": "8010137137",
+   "contactType": "customer service",
+   "areaServed": "IN",
+   "availableLanguage": "en"
+  },
+  "sameAs": [
+   "https://www.facebook.com/exoticahousing/",
+   "https://www.instagram.com/exoticahousing?igsh=MTJwcGJsbmVzODl4ag==",
+   "https://www.youtube.com/user/ExoticaHousing/videos",
+   "https://www.linkedin.com/company/exotica-housing/"
+  ]
+ }
+]
