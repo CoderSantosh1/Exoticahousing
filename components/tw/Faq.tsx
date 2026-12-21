@@ -4,12 +4,12 @@ import { useState } from "react";
 import faq from "@/content/faq-one32.json";
 
 /** One answer open at a time. */
-export default function Faq() {
+export default function Faq({ items = faq as [string, string][], html = false }: { items?: [string, string][]; html?: boolean }) {
   const [open, setOpen] = useState(-1);
 
   return (
     <div className="w-[85%] overflow-hidden max-lg:w-full">
-      {faq.map(([question, answer], i) => (
+      {items.map(([question, answer], i) => (
         <div key={question} className={`mb-[15px] overflow-hidden rounded-[5px] border border-[#dee2e6] border-b-[#ddd]! ${i > 0 ? "border-t-0" : ""}`}>
           <button
            
@@ -22,7 +22,7 @@ export default function Faq() {
             <span className="m-0">{open === i ? "−" : "+"}</span>
           </button>
           <div className={`overflow-hidden bg-white px-5 transition-all duration-400 ${open === i ? "max-h-[400px] py-[15px]" : "max-h-0"}`}>
-            <p className="my-[15px]!">{answer}</p>
+            {html ? <p className="my-[15px]!" dangerouslySetInnerHTML={{ __html: answer }} /> : <p className="my-[15px]!">{answer}</p>}
           </div>
         </div>
       ))}

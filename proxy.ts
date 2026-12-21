@@ -1,9 +1,10 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { seoSlugs } from "@/lib/data/seo-slugs";
 
 /**
  * Trailing-slash rules (same as the live site):
  *  - /exotica-one32  -> 301 -> /exotica-one32/
- *  - /exotica-one32-noida (ad landing page) keeps its slash too
+ *  - /exotica-one32-noida (ad landing page) and the keyword landing pages keep their slash too
  *  - any other /path/ -> 301 -> /path
  */
 const JOBS = ["planning-manager", "senior-architect", "guest-relation-executive"];
@@ -14,6 +15,11 @@ export function proxy(request: NextRequest) {
   if (pathname === "/exotica-one32") {
     return NextResponse.redirect(new URL(`/exotica-one32/${search}`, request.url), 301);
   }
+  // keyword landing pages keep their trailing slash (the live site sends /slug -> /slug/)
+  if (seoSlugs.includes(pathname.slice(1))) {
+    return NextResponse.redirect(new URL(`${pathname}/${search}`, request.url), 301);
+  }
+  if (seoSlugs.includes(pathname.slice(1, -1)) && pathname.endsWith("/")) return NextResponse.next();
   if (pathname === "/exotica-one32-noida") {
     return NextResponse.redirect(new URL(`/exotica-one32-noida/${search}`, request.url), 301);
   }
