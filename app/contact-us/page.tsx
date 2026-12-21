@@ -5,9 +5,8 @@ import { Reveal } from "@/components/tw/ui";
 import "../tw.css";
 
 export const metadata = {
-  title: "Contact Exotica Housing | Enquire About Properties",
-  description:
-    "Contact Exotica Housing for residential and commercial property enquiries, project information, site visits and assistance from our real estate team.",
+  title: "Contact Exotica Housing | Noida Office & Sales Enquiries",
+  description: "Contact Exotica Housing for residential project and property enquiries. Find our Noida office address, phone numbers and email contacts.",
   alternates: { canonical: "/contact-us" },
 };
 

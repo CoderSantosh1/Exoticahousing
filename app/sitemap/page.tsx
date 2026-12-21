@@ -2,8 +2,7 @@ import Shell from "@/components/tw/Shell";
 import "../tw.css";
 
 export const metadata = {
-  title: "Sitemap | Exotica Housing",
-  description: "All pages of Exotica Housing.",
+  title: "Browse the Exotica Housing sitemap to find important website pages, residential projects, company information, and other resources with ease.",
   alternates: { canonical: "/sitemap" },
 };
 

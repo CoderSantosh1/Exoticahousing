@@ -13,7 +13,7 @@ const html = (h: string) => ({ __html: h });
 /** Keyword landing page: banner, intro, advantages, who buys, features, CTA and FAQ. */
 export default function SeoLanding({ slug, page }: { slug: string; page: SeoPage }) {
   return (
-    <Shell path={`/${slug}/`} leadForm={false} compactFooter schema={page.schema}>
+    <Shell path={`/${slug}/`} leadForm={false} compactFooter seoFooter schema={page.schema}>
       <Banner title={page.h1} desktop={page.banner} mobile="/images/mob-about%20us-banner.webp" upper />
 
       <section className="relative py-[70px] text-center">

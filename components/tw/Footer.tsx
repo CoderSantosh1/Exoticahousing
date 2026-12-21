@@ -25,8 +25,8 @@ const underline = "relative after:absolute after:bottom-[-4px] after:left-0 afte
 /* thin rule under a block, running out to the left edge */
 const rule = "after:absolute after:bottom-0 after:left-[-500%] after:h-[.5px] after:w-[610%] after:bg-rule after:content-[''] max-md:after:left-0 max-md:after:w-full max-md:after:bg-[#acaba96e]";
 
-/** `compact` is the shorter footer the live site uses on the commercial page. */
-export default function Footer({ compact = false }: { compact?: boolean }) {
+/** `compact` is the shorter footer the live site uses on the commercial page; `seo` is its variant on the keyword pages (darker Disclaimer link, 2026). */
+export default function Footer({ compact = false, seo = false }: { compact?: boolean; seo?: boolean }) {
   return (
     <>
       <footer className="relative overflow-hidden border-t border-rule bg-sand max-md:pt-[110px]">
@@ -87,8 +87,8 @@ export default function Footer({ compact = false }: { compact?: boolean }) {
                       ))}
                     </div>
                     {compact ? (
-                      <div className="m-0 flex w-1/2 items-center text-[#00000030] max-lg:w-full lg:max-[1025px]:w-[55%]">
-                        <a href="/disclaimer" target="_blank" className={`mx-[6px] font-freight leading-[21px] ${underline}`}>Disclaimer</a>
+                      <div className={`m-0 flex w-1/2 items-center max-lg:w-full lg:max-[1025px]:w-[55%] ${seo ? "text-[#000000b3]" : "text-[#00000030]"}`}>
+                        <a href="/disclaimer" target="_blank" className={`mx-[6px] font-freight leading-[21px] ${seo ? "text-[14px]" : ""} ${underline}`}>Disclaimer</a>
                       </div>
                     ) : (
                       <div className="m-0 flex w-1/2 items-center max-lg:w-full lg:max-[1025px]:w-[55%]">
@@ -110,7 +110,7 @@ export default function Footer({ compact = false }: { compact?: boolean }) {
       <div className="border-t border-[#efe7e37d] bg-black pt-[9px] pb-[6px]">
         <div className="wrap flex justify-between text-[10px] leading-[15px] text-[#ffffffd9] max-md:text-center">
           {compact ? (
-            <div className="m-0 w-full">Copyright 2025, All Right Reserved EXOTICA.</div>
+            <div className="m-0 w-full">Copyright {seo ? 2026 : 2025}, All Right Reserved EXOTICA.</div>
           ) : (
             <div className="flex w-full flex-wrap">
               <div className="m-0 w-full md:w-1/2">

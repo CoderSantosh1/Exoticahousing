@@ -3,8 +3,7 @@ import box from "@/content/disclaimer-page.json";
 import "../tw.css";
 
 export const metadata = {
-  title: "Disclaimer | Exotica Housing",
-  description: "Read the official Exotica Housing website disclaimer covering website information, project details, terms of use, limitations, and user responsibilities.",
+  title: "Read the official Exotica Housing website disclaimer covering website information, project details, terms of use, limitations, and user responsibilities.",
   alternates: { canonical: "/disclaimer" },
 };
 

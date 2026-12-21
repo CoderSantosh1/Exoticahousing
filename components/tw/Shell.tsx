@@ -5,7 +5,7 @@ import Popups from "./Popups";
 import SmoothScroll from "./SmoothScroll";
 
 /** Header, footer, popups and icon font shared by the Tailwind pages. */
-export default function Shell({ path, leadForm = true, compactFooter = false, schema = [], children }: { path: string; leadForm?: boolean; compactFooter?: boolean; schema?: object[]; children: ReactNode }) {
+export default function Shell({ path, leadForm = true, compactFooter = false, seoFooter = false, schema = [], children }: { path: string; leadForm?: boolean; compactFooter?: boolean; seoFooter?: boolean; schema?: object[]; children: ReactNode }) {
   return (
     <>
       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
@@ -15,7 +15,7 @@ export default function Shell({ path, leadForm = true, compactFooter = false, sc
       <SmoothScroll />
       <Header />
       <main>{children}</main>
-      <Footer compact={compactFooter} />
+      <Footer compact={compactFooter} seo={seoFooter} />
       <Popups pageurl={`https://exoticahousing.in${path}`} leadForm={leadForm} />
     </>
   );

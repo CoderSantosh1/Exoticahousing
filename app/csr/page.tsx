@@ -7,8 +7,7 @@ import data from "@/content/csr-data.json";
 import "../tw.css";
 
 export const metadata = {
-  title: "Exotica Housing CSR | Community & Social Initiatives",
-  description: "Discover Exotica Housing's CSR initiatives focused on education, healthcare, community development, women empowerment and environmental responsibility.",
+  title: "Learn about Exotica Housing’s CSR initiatives and community-focused efforts to support social development and create a positive impact beyond real estate.",
   alternates: { canonical: "/csr" },
 };
 

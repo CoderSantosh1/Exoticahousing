@@ -5,9 +5,7 @@ import awards from "@/content/awards-list.json";
 import "../tw.css";
 
 export const metadata = {
-  title: "Exotica Housing Awards | Excellence in Real Estate",
-  description:
-    "Explore the awards and recognitions earned by Exotica Housing for excellence in real estate development, innovation, construction quality and customer trust.",
+  title: "Explore Exotica Housing’s awards and recognitions celebrating its commitment to quality construction, thoughtful design, and residential development across Delhi-NCR.",
   alternates: { canonical: "/awards" },
 };
 

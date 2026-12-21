@@ -4,8 +4,8 @@ import { ArrowLink, Reveal } from "@/components/tw/ui";
 import "../tw.css";
 
 export const metadata = {
-  title: "Careers at Exotica Housing | Real Estate Jobs",
-  description: "Explore career opportunities at Exotica Housing. View current openings and apply to join our real estate and infrastructure team.",
+  title: "Exotica Housing Careers | Job Opportunities in Noida",
+  description: "Explore career opportunities at Exotica Housing in Noida. Discover open positions, join our team and grow in a collaborative work environment.",
   alternates: { canonical: "/career" },
 };
 
