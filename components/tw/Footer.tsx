@@ -25,7 +25,7 @@ const underline = "relative after:absolute after:bottom-[-4px] after:left-0 afte
 /* thin rule under a block, running out to the left edge */
 const rule = "after:absolute after:bottom-0 after:left-[-500%] after:h-[.5px] after:w-[610%] after:bg-rule after:content-[''] max-md:after:left-0 max-md:after:w-full max-md:after:bg-[#acaba96e]";
 
-/** `compact` is the shorter footer the live site uses on the commercial page; `seo` is its variant on the keyword pages (darker Disclaimer link, 2026). */
+/** `compact` is the shorter footer the live site uses on the commercial page; `seo` is its variant on the keyword pages (copyright 2026). */
 export default function Footer({ compact = false, seo = false }: { compact?: boolean; seo?: boolean }) {
   return (
     <>
@@ -87,9 +87,9 @@ export default function Footer({ compact = false, seo = false }: { compact?: boo
                       ))}
                     </div>
                     {compact ? (
-                      <div className={`m-0 flex w-1/2 items-center max-lg:w-full lg:max-[1025px]:w-[55%] ${seo ? "text-[#000000b3]" : "text-[#00000030]"}`}>
-                        <a href="/disclaimer" target="_blank" className={`mx-[6px] font-freight leading-[21px] ${seo ? "text-[14px]" : ""} ${underline}`}>Disclaimer</a>
-                        <a href="/privacy-policy" target="_blank" className={`mx-[6px] font-freight leading-[21px] ${seo ? "text-[14px]" : ""} ${underline}`}>Privacy Policy</a>
+                      <div className={`m-0 flex w-1/2 items-center max-lg:w-full lg:max-[1025px]:w-[55%] text-black`}>
+                        <a href="/disclaimer" target="_blank" className={`mx-[6px] font-freight text-[14px] leading-[21px] ${underline}`}>Disclaimer</a>
+                        <a href="/privacy-policy" target="_blank" className={`mx-[6px] font-freight text-[14px] leading-[21px] ${underline}`}>Privacy Policy</a>
                       </div>
                     ) : (
                       <div className="m-0 flex w-1/2 items-center max-lg:w-full lg:max-[1025px]:w-[55%]">
