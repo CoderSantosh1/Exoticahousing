@@ -111,7 +111,7 @@ function LeadPopup({ pageurl, onClose }: { pageurl: string; onClose: () => void 
           <div className={row}>
             <label className="flex cursor-pointer items-start gap-[10px]">
               <input type="checkbox" name="agreement" value="yes" className="m-0 mt-[2px] size-[13px] flex-none accent-black" />
-              <span className="m-0 font-optima text-[11px] leading-[1.35] text-[#474747]">I agree to the transfer of personal data in accordance with the Privacy Policy</span>
+              <span className="m-0 font-optima text-[11px] leading-[1.35] text-[#474747]">I agree to the transfer of personal data in accordance with the <a href="/privacy-policy" target="_blank" className="underline">Privacy Policy</a></span>
             </label>
             {error("agreement")}
           </div>

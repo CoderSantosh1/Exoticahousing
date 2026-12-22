@@ -89,6 +89,7 @@ export default function Footer({ compact = false, seo = false }: { compact?: boo
                     {compact ? (
                       <div className={`m-0 flex w-1/2 items-center max-lg:w-full lg:max-[1025px]:w-[55%] ${seo ? "text-[#000000b3]" : "text-[#00000030]"}`}>
                         <a href="/disclaimer" target="_blank" className={`mx-[6px] font-freight leading-[21px] ${seo ? "text-[14px]" : ""} ${underline}`}>Disclaimer</a>
+                        <a href="/privacy-policy" target="_blank" className={`mx-[6px] font-freight leading-[21px] ${seo ? "text-[14px]" : ""} ${underline}`}>Privacy Policy</a>
                       </div>
                     ) : (
                       <div className="m-0 flex w-1/2 items-center max-lg:w-full lg:max-[1025px]:w-[55%]">
@@ -114,7 +115,7 @@ export default function Footer({ compact = false, seo = false }: { compact?: boo
           ) : (
             <div className="flex w-full flex-wrap">
               <div className="m-0 w-full md:w-1/2">
-                <a href="/disclaimer" target="_blank">Disclaimer</a> <span>|</span> <a href="/sitemap">Sitemap</a>
+                <a href="/disclaimer" target="_blank">Disclaimer</a> <span>|</span> <a href="/privacy-policy" target="_blank">Privacy Policy</a> <span>|</span> <a href="/sitemap">Sitemap</a>
               </div>
               <div className="m-0 w-full md:w-1/2 md:text-right">Copyright 2026, All Right Reserved EXOTICA.</div>
             </div>

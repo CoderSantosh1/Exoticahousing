@@ -74,7 +74,7 @@ export default function CareerForm({ job }: { job: string }) {
             <label className="m-0 flex min-h-[21px] cursor-pointer items-center text-[14px] leading-[21px] text-black opacity-80">
               <input type="checkbox" name="agreement" value="yes" className="peer m-0 size-[13px] opacity-0" />
               <span className="relative mt-[-3px] mr-[10px] ml-0 inline-block size-4 flex-none border border-black peer-checked:after:absolute peer-checked:after:top-[1px] peer-checked:after:left-[4px] peer-checked:after:h-[10px] peer-checked:after:w-[5px] peer-checked:after:rotate-45 peer-checked:after:border-r-2 peer-checked:after:border-b-2 peer-checked:after:border-black peer-checked:after:content-['']" />
-              <span className="m-0 pr-px text-[12px] leading-4 opacity-70 max-md:leading-[21px]">I agree to the transfer of personal data in accordance with the Privacy Policy</span>
+              <span className="m-0 pr-px text-[12px] leading-4 opacity-70 max-md:leading-[21px]">I agree to the transfer of personal data in accordance with the <a href="/privacy-policy" target="_blank" className="underline">Privacy Policy</a></span>
             </label>
             {error("agreement")}
           </div>
