@@ -72,7 +72,7 @@ export default function MediaTabs({ coverage, news, events, videos }: { coverage
                 {coverage.map((c) => (
                   <div key={c.href} className="m-0 w-full rounded-[8px] bg-white p-[10px] shadow-[0_1px_10px_#c5c5c5]">
                     <a href={c.href} target="_blank" rel="noopener noreferrer" className="block text-black">
-                      <div><img src={c.img} alt={c.alt} /></div>
+                      <div><img loading="lazy" decoding="async" src={c.img} alt={c.alt} /></div>
                       <div>
                         <h3 className="mt-2 mb-0 text-center font-benton! text-[15px] tracking-normal max-[993px]:text-[13px]">{c.name}</h3>
                       </div>
@@ -86,7 +86,7 @@ export default function MediaTabs({ coverage, news, events, videos }: { coverage
                   <div key={n.thumb} className={cell}>
                     <div className={newsCard}>
                       <a href={n.full} className="block" onClick={(e) => { e.preventDefault(); open(news.map((x) => x.full), i); }}>
-                        <div className={`${picture} rounded-[12px]`}><img src={n.thumb} alt="" className={zoom} /></div>
+                        <div className={`${picture} rounded-[12px]`}><img loading="lazy" decoding="async" src={n.thumb} alt="Exotica Housing media coverage" className={zoom} /></div>
                       </a>
                     </div>
                   </div>
@@ -102,7 +102,7 @@ export default function MediaTabs({ coverage, news, events, videos }: { coverage
                   <div key={e.href} className={cell}>
                     <div className={newsCard}>
                       <a href={e.href} className="block">
-                        <div className={`${picture} rounded-t-[12px]`}><img src={e.img} alt="" className={zoom} /></div>
+                        <div className={`${picture} rounded-t-[12px]`}><img loading="lazy" decoding="async" src={e.img} alt={e.title} className={zoom} /></div>
                         <div className="bg-sand pb-[10px]">
                           <small className="text-[14px]">{e.date}</small>
                           <div className="flex w-full items-center justify-between gap-4 pt-[15px]">

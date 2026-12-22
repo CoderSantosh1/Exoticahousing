@@ -28,14 +28,23 @@ export function Reveal({ as: Tag = "div", delay = 0, className = "", children, .
 /** Muted looping background video. */
 export function Video({ src, className }: { src: string; className: string }) {
   const ref = useRef<HTMLVideoElement>(null);
+  /* the file is downloaded only when the video is close to the screen */
   useEffect(() => {
     const v = ref.current;
     if (!v) return;
     v.muted = true;
-    v.play().catch(() => {});
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) v.play().catch(() => {});
+        else v.pause();
+      },
+      { rootMargin: "300px" },
+    );
+    io.observe(v);
+    return () => io.disconnect();
   }, []);
   return (
-    <video ref={ref} className={className} autoPlay loop muted playsInline>
+    <video ref={ref} className={className} preload="none" loop muted playsInline>
       <source src={src} type="video/mp4" />
     </video>
   );

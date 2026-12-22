@@ -1,200 +1,174 @@
 [
- {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-   {
-    "@type": "ListItem",
-    "position": 1,
-    "name": "Home",
-    "item": "https://exoticahousing.in/"
-   },
-   {
-    "@type": "ListItem",
-    "position": 2,
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://exoticahousing.in/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Buy Office in Exotica one32 Noida",
+        "item": "https://exoticahousing.in/exotica-one32/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Exotica Housing",
+    "url": "https://exoticahousing.in/exotica-one32/",
+    "logo": "https://exoticahousing.in/images/logo.svg",
+    "sameAs": [
+      "https://www.facebook.com/exoticahousing/",
+      "https://www.instagram.com/exoticahousing/",
+      "https://x.com/exoticahousing/",
+      "https://www.youtube.com/@exoticahousing/videos"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+91 8010137137",
+      "contactType": "Customer Service"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
     "name": "Buy Office in Exotica one32 Noida",
-    "item": "https://exoticahousing.in/buy-office-in-exotica-one32-noida/"
-   }
-  ]
- },
- {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Exotica Housing",
-  "url": "https://exoticahousing.in/buy-office-in-exotica-one32-noida/",
-  "logo": "https://exoticahousing.in/images/logo.svg",
-  "sameAs": [
-   "https://www.facebook.com/exoticahousing/",
-   "https://www.instagram.com/exoticahousing/",
-   "https://x.com/exoticahousing/",
-   "https://www.youtube.com/@exoticahousing/videos"
-  ],
-  "contactPoint": {
-   "@type": "ContactPoint",
-   "telephone": "+91 8010137137",
-   "contactType": "Customer Service"
+    "url": "https://exoticahousing.in/exotica-one32/",
+    "logo": "https://exoticahousing.in/images/logo.svg",
+    "image": "https://exoticahousing.in/images/service/buy-exo-office.jpg",
+    "description": "Explore options to buy office spaces in Exotica one32, Noida, designed for modern businesses seeking premium locations.",
+    "telephone": "+91 8010137137",
+    "priceRange": "Contact for pricing",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 28.628454,
+      "longitude": 77.376945
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "H-63, Sector 63, Noida",
+      "addressLocality": "Noida",
+      "addressRegion": "Uttar Pradesh",
+      "postalCode": "201301",
+      "addressCountry": "IN"
+    },
+    "openingHours": "Mo-Su 09:00-18:00"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Office Space Purchase",
+    "provider": {
+      "@type": "Organization",
+      "name": "Exotica Housing",
+      "url": "https://exoticahousing.in/exotica-one32/"
+    },
+    "description": "Services for purchasing office spaces in Exotica one32, Noida, suitable for various business needs.",
+    "areaServed": "Noida",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "INR",
+      "price": "Contact for pricing"
+    }
+  },
+  {
+    "@context": "http://schema.org/",
+    "@type": "Product",
+    "name": "Buy Office in Exotica one32 Noida",
+    "brand": "Exotica Housing",
+    "description": "Premium office spaces available for purchase in Exotica one32, Noida.",
+    "image": "https://exoticahousing.in/images/service/buy-exo-office.jpg"
+  },
+  {
+    "@context": "http://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What types of office spaces are available in Exotica one32 Noida?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Exotica one32 offers premium IT/ITES lockable and un-lockable office spaces with flexible floor plates, ranging typically from  780 – 3,200 sq ft (super area), catering to various business scales."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the RERA registration number for Exotica one32 Noida?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Exotica one32 Noida is RERA registered with the number UPRERAPRJ731857/04/2025, ensuring transparency and regulatory compliance for your investment."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What makes Sector 132 Noida a prime location for an office?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sector 132 is a designated Central Business District (CBD) in Noida, situated directly on the Noida Expressway. It benefits from excellent metro and road connectivity, proximity to major IT companies (Adobe, Infosys) and high-density residential areas (Jaypee Wish Town), ensuring a robust talent pool and business ecosystem."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the key amenities available in Exotica one32 office buildings?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Exotica one32 offers world-class amenities including smart building management systems, high-speed elevators (11+ lifts), ample multi-level parking, 24/7 security with advanced surveillance, power backup, integrated security access, a grand lobby, and dedicated cooling lines for server rooms. It also features wellness zones, food courts, and cafes."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the investment potential of buying an office in Exotica one32?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Given its prime location, modern infrastructure, and the continuous growth of Noida's commercial sector, Exotica one32 presents a promising investment opportunity. The demand for premium office spaces in this commercial zone continues to support its long-term investment potential."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Exotica one32 a green building?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, Exotica one32 is designed with sustainability in mind, incorporating energy-efficient systems, rainwater harvesting, and waste management. It is targeting LEED Platinum certification, reflecting a commitment to eco-friendly operations."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I customize my office space in Exotica one32?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, the office spaces in Exotica one32 are designed with flexible floor plates, allowing businesses to customize layouts to suit their specific operational needs, whether for open-plan collaborative areas or private cabins."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the connectivity advantages for businesses in Exotica one32?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Its location on the Noida Expressway provides direct access to Delhi, Greater Noida, Yamuna Expressway, and the FNG Expressway. It's also minutes away from Sector 137 Metro Station, making it highly accessible for employees and clients."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is Exotica Group's reputation in commercial real estate?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Exotica Group has over two decades of excellence, known for delivering high-quality residential and commercial projects. They have a strong reputation for architectural brilliance, superior construction quality, timely delivery, and a customer-centric approach, making them a trusted developer."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are there any specific businesses that would thrive in Exotica one32?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Businesses benefiting most include IT/ITES firms, corporate headquarters, financial services, consultancies, e-commerce companies, and any enterprise seeking a prestigious, technologically advanced, and well-connected office in a vibrant business hub."
+        }
+      }
+    ]
   }
- },
- {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Buy Office in Exotica one32 Noida",
-  "url": "https://exoticahousing.in/buy-office-in-exotica-one32-noida/",
-  "logo": "https://exoticahousing.in/images/logo.svg",
-  "image": "https://exoticahousing.in/images/service/buy-exo-office.jpg",
-  "description": "Explore options to buy office spaces in Exotica one32, Noida, designed for modern businesses seeking premium locations.",
-  "telephone": "+91 8010137137",
-  "priceRange": "Contact for pricing",
-  "geo": {
-   "@type": "GeoCoordinates",
-   "latitude": 28.628454,
-   "longitude": 77.376945
-  },
-  "aggregateRating": {
-   "@type": "AggregateRating",
-   "ratingValue": "4.8",
-   "bestRating": "5",
-   "ratingCount": "150"
-  },
-  "address": {
-   "@type": "PostalAddress",
-   "streetAddress": "H-63, Sector 63, Noida",
-   "addressLocality": "Noida",
-   "addressRegion": "Uttar Pradesh",
-   "postalCode": "201304",
-   "addressCountry": "IN"
-  },
-  "openingHours": "Mo-Su 09:00-18:00"
- },
- {
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "serviceType": "Office Space Purchase",
-  "provider": {
-   "@type": "Organization",
-   "name": "Exotica Housing",
-   "url": "https://exoticahousing.in/buy-office-in-exotica-one32-noida/"
-  },
-  "description": "Services for purchasing office spaces in Exotica one32, Noida, suitable for various business needs.",
-  "areaServed": "Noida",
-  "offers": {
-   "@type": "Offer",
-   "priceCurrency": "INR",
-   "price": "Contact for pricing"
-  }
- },
- {
-  "@context": "http://schema.org/",
-  "@type": "Product",
-  "name": "Buy Office in Exotica one32 Noida",
-  "brand": "Exotica Housing",
-  "description": "Premium office spaces available for purchase in Exotica one32, Noida.",
-  "image": "https://exoticahousing.in/images/service/buy-exo-office.jpg",
-  "aggregateRating": {
-   "@type": "AggregateRating",
-   "ratingValue": "4.8",
-   "reviewCount": "150"
-  },
-  "review": [
-   {
-    "@type": "Review",
-    "author": "Anshumna krishna",
-    "datePublished": "2025-06",
-    "description": "The office spaces in Exotica one32 are exceptional. Great location and facilities.",
-    "name": "Anshuman krishna",
-    "reviewRating": {
-     "@type": "Rating",
-     "bestRating": "5.0",
-     "ratingValue": "5.0",
-     "worstRating": "4.0"
-    }
-   }
-  ]
- },
- {
-  "@context": "http://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-   {
-    "@type": "Question",
-    "name": "What types of office spaces are available in Exotica one32 Noida?",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "Exotica one32 offers premium IT/ITES lockable and un-lockable office spaces with flexible floor plates, ranging typically from  780 – 3,200 sq ft (super area), catering to various business scales."
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "What is the RERA registration number for Exotica one32 Noida?",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "Exotica one32 Noida is RERA registered with the number UPRERAPRJ731857/04/2025, ensuring transparency and regulatory compliance for your investment."
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "What makes Sector 132 Noida a prime location for an office?",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "Sector 132 is a designated Central Business District (CBD) in Noida, situated directly on the Noida Expressway. It benefits from excellent metro and road connectivity, proximity to major IT companies (Adobe, Infosys) and high-density residential areas (Jaypee Wish Town), ensuring a robust talent pool and business ecosystem."
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "What are the key amenities available in Exotica one32 office buildings?",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "Exotica one32 offers world-class amenities including smart building management systems, high-speed elevators (11+ lifts), ample multi-level parking, 24/7 security with advanced surveillance, power backup, integrated security access, a grand lobby, and dedicated cooling lines for server rooms. It also features wellness zones, food courts, and cafes."
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "What is the investment potential of buying an office in Exotica one32?",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "Given its prime location, modern infrastructure, and the continuous growth of Noida's commercial sector, Exotica one32 presents a promising investment opportunity. The demand for premium office spaces in this commercial zone continues to support its long-term investment potential."
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "Is Exotica one32 a green building?",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "Yes, Exotica one32 is designed with sustainability in mind, incorporating energy-efficient systems, rainwater harvesting, and waste management. It is targeting LEED Platinum certification, reflecting a commitment to eco-friendly operations."
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "Can I customize my office space in Exotica one32?",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "Yes, the office spaces in Exotica one32 are designed with flexible floor plates, allowing businesses to customize layouts to suit their specific operational needs, whether for open-plan collaborative areas or private cabins."
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "What are the connectivity advantages for businesses in Exotica one32?",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "Its location on the Noida Expressway provides direct access to Delhi, Greater Noida, Yamuna Expressway, and the FNG Expressway. It's also minutes away from Sector 137 Metro Station, making it highly accessible for employees and clients."
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "What is Exotica Group's reputation in commercial real estate?",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "Exotica Group has over two decades of excellence, known for delivering high-quality residential and commercial projects. They have a strong reputation for architectural brilliance, superior construction quality, timely delivery, and a customer-centric approach, making them a trusted developer."
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "Are there any specific businesses that would thrive in Exotica one32?",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "Businesses benefiting most include IT/ITES firms, corporate headquarters, financial services, consultancies, e-commerce companies, and any enterprise seeking a prestigious, technologically advanced, and well-connected office in a vibrant business hub."
-    }
-   }
-  ]
- }
 ]

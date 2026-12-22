@@ -14,7 +14,7 @@ export default function EventGallery({ photos }: { photos: { src: string; alt: s
           <div className="group relative mt-[25px] w-full max-lg:mt-[15px]">
             <a href={p.src} className="block" onClick={(e) => { e.preventDefault(); open(photos.map((x) => x.src), i); }}>
               <div className={`${zoomCard} relative rounded-[12px]`}>
-                <img src={p.src} alt={p.alt} className="h-full transition-all duration-[850ms] group-hover:scale-110" />
+                <img loading="lazy" decoding="async" src={p.src} alt={p.alt} className="h-full transition-all duration-[850ms] group-hover:scale-110" />
               </div>
             </a>
           </div>

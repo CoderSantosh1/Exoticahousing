@@ -180,18 +180,12 @@
      "latitude": 28.628454,
      "longitude": 77.376945
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -219,27 +213,7 @@
     "name": "A-Grade Workspaces for Corporates in Noida",
     "brand": "Exotica Housing",
     "description": "Premium A-Grade workspaces designed for corporates in Noida.",
-    "image": "https://exoticahousing.in/images/service/workspace.jpg",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "The A-Grade workspace provided by Exotica Housing is exceptional. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/service/workspace.jpg"
    },
    {
     "@context": "https://schema.org",
@@ -510,18 +484,12 @@
      "latitude": 28.628454,
      "longitude": 77.376945
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -549,27 +517,7 @@
     "name": "Buy Office in Exotica 132 Noida",
     "brand": "Exotica Housing",
     "description": "Premium office spaces available for purchase in Exotica 132, Noida.",
-    "image": "https://exoticahousing.in/images/service/buy-exo-office.jpg",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "The office spaces in Exotica 132 are exceptional. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/service/buy-exo-office.jpg"
    },
    {
     "@context": "http://schema.org",
@@ -841,18 +789,12 @@
      "latitude": 28.628454,
      "longitude": 77.376945
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -880,27 +822,7 @@
     "name": "Buy Office Space in Noida Expressway",
     "brand": "Exotica Housing",
     "description": "Premium office spaces available for purchase in Noida Expressway, designed for modern businesses.",
-    "image": "https://exoticahousing.in/images/service/buyoffice.jpg",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "The office spaces available for purchase in Noida Expressway by Exotica Housing are exceptional. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/service/buyoffice.jpg"
    },
    {
     "@context": "https://schema.org",
@@ -1168,18 +1090,12 @@
      "latitude": 28.628454,
      "longitude": 77.376945
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -1207,27 +1123,7 @@
     "name": "Commercial Offices for Sale in Noida",
     "brand": "Exotica Housing",
     "description": "Premium commercial offices available for sale in Noida, designed for modern businesses.",
-    "image": "https://exoticahousing.in/images/service/com_office.jpg",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "The commercial offices for sale by Exotica Housing are exceptional. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/service/com_office.jpg"
    },
    {
     "@context": "https://schema.org",
@@ -1486,18 +1382,12 @@
      "latitude": 28.628454,
      "longitude": 77.376945
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -1525,27 +1415,7 @@
     "name": "Commercial Property in Sector 132 Noida",
     "brand": "Exotica Housing",
     "description": "Premium commercial properties available for sale in Sector 132 Noida, designed for modern businesses.",
-    "image": "https://exoticahousing.in/images/service/comericial-132.webp",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "The commercial properties in Sector 132 Noida by Exotica Housing are exceptional. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/service/comericial-132.webp"
    },
    {
     "@context": "https://schema.org",
@@ -1800,18 +1670,12 @@
      "latitude": 28.628454,
      "longitude": 77.376945
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -1839,27 +1703,7 @@
     "name": "Corporate Office Space Noida for Sale",
     "brand": "Exotica Housing",
     "description": "Premium corporate office spaces designed for modern businesses in Noida.",
-    "image": "https://exoticahousing.in/images/service/corporate1.jpg",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "The corporate office spaces provided by Exotica Housing are exceptional. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/service/corporate1.jpg"
    },
    {
     "@context": "https://schema.org",
@@ -2129,18 +1973,12 @@
      "latitude": 28.628454,
      "longitude": 77.376945
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -2168,27 +2006,7 @@
     "name": "Exclusive Commercial Spaces in Noida",
     "brand": "Exotica Housing",
     "description": "Premium exclusive commercial spaces designed for modern businesses in Noida.",
-    "image": "https://exoticahousing.in/images/service/ex1.jpg",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "The exclusive commercial spaces provided by Exotica Housing are exceptional. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/service/ex1.jpg"
    },
    {
     "@context": "https://schema.org",
@@ -2459,18 +2277,12 @@
      "latitude": 28.628454,
      "longitude": 77.376945
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -2498,27 +2310,7 @@
     "name": "Exotica 132 in Noida",
     "brand": "Exotica Housing",
     "description": "Premium commercial spaces available in Exotica 132, Noida.",
-    "image": "https://exoticahousing.in/images/service/buy-exo-office.jpg",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "Exotica 132 in Noida offers exceptional commercial spaces. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/service/buy-exo-office.jpg"
    },
    {
     "@context": "http://schema.org",
@@ -2789,18 +2581,12 @@
      "latitude": 28.628454,
      "longitude": 77.376945
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -2828,27 +2614,7 @@
     "name": "Exotica 132 IT/ITS",
     "brand": "Exotica Housing",
     "description": "Premium commercial spaces designed for modern businesses in Noida.",
-    "image": "https://exoticahousing.in/images/Banner-one32-23.webp",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "The Exotica 132 IT/ITS by Exotica Housing is exceptional. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/Banner-one32-23.webp"
    },
    {
     "@context": "https://schema.org",
@@ -3115,18 +2881,12 @@
      "latitude": 28.628454,
      "longitude": 77.376945
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -3154,27 +2914,7 @@
     "name": "Exotica 132 Office Space",
     "brand": "Exotica Housing",
     "description": "Premium office spaces designed for modern businesses in Exotica 132, Noida.",
-    "image": "https://exoticahousing.in/images/service/office-space.jpg",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "The office space in Exotica 132 is exceptional. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/service/office-space.jpg"
    },
    {
     "@context": "https://schema.org",
@@ -3445,18 +3185,12 @@
      "latitude": 28.628454,
      "longitude": 77.376945
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -3484,27 +3218,7 @@
     "name": "Exotica Group Commercial Projects",
     "brand": "Exotica Housing",
     "description": "Premium commercial spaces available through Exotica Group, designed for modern businesses in Noida.",
-    "image": "https://exoticahousing.in/images/service/exo-group.jpg",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "The commercial projects by Exotica Group are exceptional. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/service/exo-group.jpg"
    },
    {
     "@context": "http://schema.org",
@@ -3855,18 +3569,12 @@
      "latitude": 28.628454,
      "longitude": 77.376945
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -3894,27 +3602,7 @@
     "name": "Exotica Noida Expressway Projects",
     "brand": "Exotica Housing",
     "description": "Premium commercial spaces available through Exotica along the Noida Expressway, designed for modern businesses.",
-    "image": "https://exoticahousing.in/images/service/exoticahousing.jpg",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "The projects along the Noida Expressway by Exotica Housing are exceptional. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/service/exoticahousing.jpg"
    },
    {
     "@context": "https://schema.org",
@@ -4184,18 +3872,12 @@
      "latitude": 28.628454,
      "longitude": 77.376945
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -4223,27 +3905,7 @@
     "name": "High-end Office Space in Sector 132 Noida",
     "brand": "Exotica Housing",
     "description": "Premium office spaces designed for modern businesses in Sector 132 Noida.",
-    "image": "https://exoticahousing.in/images/service/high-132.webp",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "The office space provided by Exotica Housing is top-notch. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/service/high-132.webp"
    },
    {
     "@context": "https://schema.org",
@@ -4514,18 +4176,12 @@
      "latitude": 28.628454,
      "longitude": 77.376945
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -4553,27 +4209,7 @@
     "name": "Iconic Office in Exotica 132, Noida",
     "brand": "Exotica Housing",
     "description": "Premium iconic office spaces designed for modern businesses in Exotica 132, Noida.",
-    "image": "https://exoticahousing.in/images/service/iconic.jpg",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "The iconic office spaces provided by Exotica Housing are exceptional. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/service/iconic.jpg"
    },
    {
     "@context": "https://schema.org",
@@ -4844,18 +4480,12 @@
      "latitude": 28.628454,
      "longitude": 77.376945
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -4883,27 +4513,7 @@
     "name": "Luxury Commercial Projects in Noida",
     "brand": "Exotica Housing",
     "description": "Premium commercial spaces designed for modern businesses in Noida.",
-    "image": "https://exoticahousing.in/images/about-banner.webp",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "The luxury commercial projects by Exotica Housing are exceptional. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/about-banner.webp"
    },
    {
     "@context": "http://schema.org",
@@ -5173,18 +4783,12 @@
      "latitude": 28.628454,
      "longitude": 77.376945
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -5212,27 +4816,7 @@
     "name": "Modern Office Buildings Noida Expressway",
     "brand": "Exotica Housing",
     "description": "Premium modern office buildings designed for contemporary businesses along the Noida Expressway.",
-    "image": "https://exoticahousing.in/images/service/modern-office.webp",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "The modern office buildings provided by Exotica Housing are exceptional. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/service/modern-office.webp"
    },
    {
     "@context": "https://schema.org",
@@ -5503,18 +5087,12 @@
      "latitude": 28.628454,
      "longitude": 77.376945
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -5542,27 +5120,7 @@
     "name": "Noida Premium Commercial Projects",
     "brand": "Exotica Housing",
     "description": "High-quality commercial projects available in Noida, designed for modern businesses.",
-    "image": "https://exoticahousing.in/images/about-banner.webp",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "The premium commercial projects by Exotica Housing are exceptional. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/about-banner.webp"
    },
    {
     "@context": "https://schema.org",
@@ -5830,18 +5388,12 @@
      "latitude": 28.628454,
      "longitude": 77.376945
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -5869,27 +5421,7 @@
     "name": "Office Space for Sale in Noida Expressway",
     "brand": "Exotica Housing",
     "description": "Premium office spaces available for sale along the Noida Expressway, designed for modern businesses.",
-    "image": "https://exoticahousing.in/images/service/officesale.jpg",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "The office spaces for sale along the Noida Expressway by Exotica Housing are exceptional. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/service/officesale.jpg"
    },
    {
     "@context": "https://schema.org",
@@ -6244,18 +5776,12 @@
      "latitude": 28.628454,
      "longitude": 77.376945
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -6283,27 +5809,7 @@
     "name": "Premium Office Spaces in Noida",
     "brand": "Exotica Housing",
     "description": "High-quality office spaces available for businesses in Noida.",
-    "image": "https://exoticahousing.in/images/service/premium-office.jpg",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "The premium office spaces by Exotica Housing are exceptional. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/service/premium-office.jpg"
    },
    {
     "@context": "https://schema.org",
@@ -6574,18 +6080,12 @@
      "latitude": 28.628454,
      "longitude": 77.376945
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -6613,27 +6113,7 @@
     "name": "Premium Office Towers Noida",
     "brand": "Exotica Housing",
     "description": "High-quality premium office towers designed for modern businesses in Noida.",
-    "image": "https://exoticahousing.in/images/service/prem1.png",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "The premium office towers provided by Exotica Housing are exceptional. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/service/prem1.png"
    },
    {
     "@context": "https://schema.org",
@@ -6904,18 +6384,12 @@
      "latitude": 28.4845,
      "longitude": 77.3845
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Greater Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -6943,27 +6417,7 @@
     "name": "Smart Commercial Spaces Greater Noida",
     "brand": "Exotica Housing",
     "description": "Innovative smart commercial spaces designed for modern businesses in Greater Noida.",
-    "image": "https://exoticahousing.in/images/service/smart1.png",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "The smart commercial spaces provided by Exotica Housing are exceptional. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/service/smart1.png"
    },
    {
     "@context": "https://schema.org",
@@ -7234,18 +6688,12 @@
      "latitude": 28.628454,
      "longitude": 77.376945
     },
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "bestRating": "5",
-     "ratingCount": "150"
-    },
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "H-63, Sector 63, Noida",
      "addressLocality": "Noida",
      "addressRegion": "Uttar Pradesh",
-     "postalCode": "201304",
+     "postalCode": "201301",
      "addressCountry": "IN"
     },
     "openingHours": "Mo-Su 09:00-18:00"
@@ -7273,27 +6721,7 @@
     "name": "Top Commercial Properties in Noida",
     "brand": "Exotica Housing",
     "description": "Premium commercial properties designed for modern businesses in Noida.",
-    "image": "https://exoticahousing.in/images/service/top-commercial1.png",
-    "aggregateRating": {
-     "@type": "AggregateRating",
-     "ratingValue": "4.8",
-     "reviewCount": "150"
-    },
-    "review": [
-     {
-      "@type": "Review",
-      "author": "Anshumna krishna",
-      "datePublished": "2025-06",
-      "description": "The top commercial properties provided by Exotica Housing are exceptional. Great location and facilities.",
-      "name": "Anshuman krishna",
-      "reviewRating": {
-       "@type": "Rating",
-       "bestRating": "5.0",
-       "ratingValue": "5.0",
-       "worstRating": "4.0"
-      }
-     }
-    ]
+    "image": "https://exoticahousing.in/images/service/top-commercial1.png"
    },
    {
     "@context": "https://schema.org",

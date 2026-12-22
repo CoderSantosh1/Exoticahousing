@@ -57,7 +57,27 @@ const nextConfig: NextConfig = {
     },
   },
   async redirects() {
-    return legacy.map(([source, destination]) => ({ source, destination, statusCode: 301 as const }));
+    return [
+      // one address only: www -> non-www
+      { source: "/:path*", has: [{ type: "host" as const, value: "www.exoticahousing.in" }], destination: "https://exoticahousing.in/:path*", statusCode: 301 as const },
+      ...legacy.map(([source, destination]) => ({ source, destination, statusCode: 301 as const })),
+    ];
+  },
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        headers: [
+          { key: "Strict-Transport-Security", value: "max-age=63072000" },
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+        ],
+      },
+      // pictures and video do not change often
+      { source: "/:dir(images|uploads|video|fonts)/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=2592000, stale-while-revalidate=86400" }] },
+    ];
   },
   async rewrites() {
     return {

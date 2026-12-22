@@ -59,7 +59,7 @@ export default function Footer({ compact = false, seo = false }: { compact?: boo
             <div className="m-0 w-full px-3 md:w-5/12">
               <div className="pt-[86px] pb-[42px] max-md:pt-4 max-md:pb-10">
                 <div className="m-0 w-[174px] max-md:absolute max-md:top-10">
-                  <a href="/"><img src={compact ? "/images/logob.svg" : "/images/exotica-black.svg"} alt="exotica" /></a>
+                  <a href="/"><img loading="lazy" decoding="async" src={compact ? "/images/logob.svg" : "/images/exotica-black.svg"} alt="exotica" /></a>
                 </div>
                 <div className="pt-[82px] max-md:pt-0">
                   <div className={`relative flex justify-between pb-10 max-md:pb-4 ${rule}`}>
@@ -93,10 +93,10 @@ export default function Footer({ compact = false, seo = false }: { compact?: boo
                     ) : (
                       <div className="m-0 flex w-1/2 items-center max-lg:w-full lg:max-[1025px]:w-[55%]">
                         <a href="https://apps.apple.com/in/app/exotica-group/id6746064442" target="_blank" rel="noopener noreferrer" className="mx-[3px]">
-                          <img src="/images/applestore.svg" alt="apple store" />
+                          <img loading="lazy" decoding="async" src="/images/applestore.svg" alt="apple store" />
                         </a>
                         <a href="https://play.google.com/store/apps/details?id=com.exoticaapp" target="_blank" rel="noopener noreferrer" className="mx-[3px]">
-                          <img src="/images/googleplaystore.svg" alt="google play store" />
+                          <img loading="lazy" decoding="async" src="/images/googleplaystore.svg" alt="google play store" />
                         </a>
                       </div>
                     )}
