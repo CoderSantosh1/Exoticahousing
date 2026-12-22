@@ -1,4 +1,7 @@
 import { Reveal, ScrollLine, Video } from "./ui";
+import sizes from "@/content/banner-sizes.json";
+
+const size = (src?: string) => (sizes as Record<string, number[]>)[src ?? ""];
 
 /** Inner-page banner: picture or video with the page title over it. */
 export default function Banner({ title, desktop, mobile, video, alt = "", upper = false, col = "lg:w-7/12" }: { title: React.ReactNode; desktop?: string; mobile?: string; video?: string; alt?: string; upper?: boolean; col?: string }) {
@@ -7,10 +10,11 @@ export default function Banner({ title, desktop, mobile, video, alt = "", upper 
       {video ? (
         <Video src={video} className="w-full object-cover max-lg:h-[500px]" />
       ) : (
-        <>
-          <img src={desktop} alt={alt} className="m-0 hidden md:block" />
-          <img src={mobile} alt={alt} className="m-0 block md:hidden" />
-        </>
+        /* one download per screen size, and the space is reserved before the picture arrives (no layout shift) */
+        <picture>
+          {desktop && <source media="(min-width: 768px)" srcSet={desktop} width={size(desktop)?.[0]} height={size(desktop)?.[1]} />}
+          <img src={mobile} alt={alt} width={size(mobile)?.[0]} height={size(mobile)?.[1]} fetchPriority="high" className="m-0 block h-auto" />
+        </picture>
       )}
       <div className="absolute inset-0 z-[1]">
         <div className="wrap h-full">
